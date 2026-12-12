@@ -1,0 +1,4 @@
+jute_cercospora_leaf_spot
+jute_golden_mosaic
+jute_healthy
+jute_stem_rot

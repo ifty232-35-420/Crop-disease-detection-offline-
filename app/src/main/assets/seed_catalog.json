@@ -1,0 +1,365 @@
+{
+  "orderPhone": "01608868376",
+  "orderPhoneBn": "০১৬০৮৮৬৮৩৭৬",
+  "crops": [
+    {
+      "crop": "Banana",
+      "cropBn": "কলা",
+      "image": "seed_images/banana.webp",
+      "variants": [
+        {
+          "variantName": "Mortoman Banana Sapling",
+          "variantNameBn": "মর্তমান কলা গাছ",
+          "brand": "Local Nursery",
+          "brandBn": "স্থানীয় নার্সারি",
+          "weightOrUnit": "1 sapling",
+          "weightOrUnitBn": "১টি চারা",
+          "priceBdt": 500
+        }
+      ]
+    },
+    {
+      "crop": "Chili",
+      "cropBn": "মরিচ",
+      "image": "seed_images/chili.webp",
+      "variants": [
+        {
+          "variantName": "BARI Morich-3",
+          "variantNameBn": "বারি মরিচ-৩",
+          "brand": "BARI",
+          "brandBn": "বারি",
+          "weightOrUnit": "10g packet",
+          "weightOrUnitBn": "১০ গ্রাম প্যাকেট",
+          "priceBdt": 60
+        },
+        {
+          "variantName": "Akash F1",
+          "variantNameBn": "আকাশ এফ১",
+          "brand": "Lal Teer",
+          "brandBn": "লাল তীর",
+          "weightOrUnit": "5g packet",
+          "weightOrUnitBn": "৫ গ্রাম প্যাকেট",
+          "priceBdt": 210,
+          "originalPriceBdt": 250
+        },
+        {
+          "variantName": "Bullet F1",
+          "variantNameBn": "বুলেট এফ১",
+          "brand": "ACI Seed",
+          "brandBn": "এসিআই সিড",
+          "weightOrUnit": "5g packet",
+          "weightOrUnitBn": "৫ গ্রাম প্যাকেট",
+          "priceBdt": 320,
+          "originalPriceBdt": 380
+        }
+      ]
+    },
+    {
+      "crop": "Jute",
+      "cropBn": "পাট",
+      "image": "seed_images/jute.webp",
+      "variants": [
+        {
+          "variantName": "Tita Pat Shak",
+          "variantNameBn": "তিতা পাট শাক",
+          "brand": "Manik Seed",
+          "brandBn": "মণিক সিড",
+          "weightOrUnit": "20g packet",
+          "weightOrUnitBn": "২০ গ্রাম প্যাকেট",
+          "priceBdt": 40,
+          "originalPriceBdt": 80
+        },
+        {
+          "variantName": "Deshi Pat Shak Seed",
+          "variantNameBn": "দেশি পাট শাক বীজ",
+          "brand": "Local",
+          "brandBn": "স্থানীয়",
+          "weightOrUnit": "200g packet",
+          "weightOrUnitBn": "২০০ গ্রাম প্যাকেট",
+          "priceBdt": 59
+        },
+        {
+          "variantName": "Indian Jute Seed Nabin-524",
+          "variantNameBn": "ইন্ডিয়ান পাট বীজ নবীন-৫২৪",
+          "brand": "NSC / Neha Seed",
+          "brandBn": "এনএসসি / নেহা সিড",
+          "weightOrUnit": "2 kg bag",
+          "weightOrUnitBn": "২ কেজি ব্যাগ",
+          "priceBdt": 449,
+          "originalPriceBdt": 580
+        },
+        {
+          "variantName": "Kushtia Suti Jute Seed",
+          "variantNameBn": "কুষ্টিয়া সুতি পাট বীজ",
+          "brand": "Prime Seed",
+          "brandBn": "প্রাইম সিড",
+          "weightOrUnit": "1 kg packet",
+          "weightOrUnitBn": "১ কেজি প্যাকেট",
+          "priceBdt": 270,
+          "originalPriceBdt": 350
+        }
+      ]
+    },
+    {
+      "crop": "Mango",
+      "cropBn": "আম",
+      "image": "seed_images/mango.webp",
+      "variants": [
+        {
+          "variantName": "BARI Aam-4 Graft",
+          "variantNameBn": "বারি আম-৪ কলম",
+          "brand": "BARI",
+          "brandBn": "বারি",
+          "weightOrUnit": "1 grafted sapling",
+          "weightOrUnitBn": "১টি কলম চারা",
+          "priceBdt": 350
+        },
+        {
+          "variantName": "Amrapali Graft",
+          "variantNameBn": "আম্রপালি কলম",
+          "brand": "Local Nursery",
+          "brandBn": "স্থানীয় নার্সারি",
+          "weightOrUnit": "1 grafted sapling",
+          "weightOrUnitBn": "১টি কলম চারা",
+          "priceBdt": 250
+        },
+        {
+          "variantName": "Himsagar Graft",
+          "variantNameBn": "হিমসাগর কলম",
+          "brand": "Local Nursery",
+          "brandBn": "স্থানীয় নার্সারি",
+          "weightOrUnit": "1 grafted sapling",
+          "weightOrUnitBn": "১টি কলম চারা",
+          "priceBdt": 300
+        }
+      ]
+    },
+    {
+      "crop": "Potato",
+      "cropBn": "আলু",
+      "image": "seed_images/potato.webp",
+      "variants": [
+        {
+          "variantName": "Advance Potato Seed",
+          "variantNameBn": "অ্যাডভান্স আলু বীজ",
+          "brand": "Advance Seed Ltd",
+          "brandBn": "অ্যাডভান্স সিড লিমিটেড",
+          "weightOrUnit": "40 kg sack",
+          "weightOrUnitBn": "৪০ কেজি বস্তা",
+          "priceBdt": 1400
+        },
+        {
+          "variantName": "BADC Potato 1 - Sunshine",
+          "variantNameBn": "বিএডিসি আলু ১ - সানশাইন",
+          "brand": "BADC",
+          "brandBn": "বিএডিসি",
+          "weightOrUnit": "40 kg sack",
+          "weightOrUnitBn": "৪০ কেজি বস্তা",
+          "priceBdt": 1480,
+          "note": "Plus ৳350 transport/courier — total ৳1,830",
+          "noteBn": "যোগাযোগ/কুরিয়ার ৳৩৫০ অতিরিক্ত — মোট ৳১,৮৩০"
+        }
+      ]
+    },
+    {
+      "crop": "Rice",
+      "cropBn": "ধান",
+      "image": "seed_images/rice.webp",
+      "variants": [
+        {
+          "variantName": "BRRI dhan28",
+          "variantNameBn": "ব্রি ধান২৮",
+          "brand": "BADC",
+          "brandBn": "বিএডিসি",
+          "weightOrUnit": "10 kg bag",
+          "weightOrUnitBn": "১০ কেজি ব্যাগ",
+          "priceBdt": 550
+        },
+        {
+          "variantName": "BRRI dhan49",
+          "variantNameBn": "ব্রি ধান৪৯",
+          "brand": "BADC",
+          "brandBn": "বিএডিসি",
+          "weightOrUnit": "10 kg bag",
+          "weightOrUnitBn": "১০ কেজি ব্যাগ",
+          "priceBdt": 580
+        },
+        {
+          "variantName": "Hira-1 Hybrid Rice",
+          "variantNameBn": "হীরা-১ হাইব্রিড ধান",
+          "brand": "Lal Teer",
+          "brandBn": "লাল তীর",
+          "weightOrUnit": "5 kg bag",
+          "weightOrUnitBn": "৫ কেজি ব্যাগ",
+          "priceBdt": 1250,
+          "originalPriceBdt": 1400
+        }
+      ]
+    },
+    {
+      "crop": "Tomato",
+      "cropBn": "টমেটো",
+      "image": "seed_images/tomato.webp",
+      "variants": [
+        {
+          "variantName": "Lal Bahadur",
+          "variantNameBn": "লাল বাহাদুর",
+          "brand": "Lal Teer",
+          "brandBn": "লাল তীর",
+          "weightOrUnit": "5g packet",
+          "weightOrUnitBn": "৫ গ্রাম প্যাকেট",
+          "priceBdt": 250,
+          "originalPriceBdt": 300
+        },
+        {
+          "variantName": "Baahubali",
+          "variantNameBn": "বাহুবলী",
+          "brand": "A.R. Malik Seeds",
+          "brandBn": "এ.আর. মালিক সিডস",
+          "weightOrUnit": "5g packet",
+          "weightOrUnitBn": "৫ গ্রাম প্যাকেট",
+          "priceBdt": 1400,
+          "originalPriceBdt": 2000
+        },
+        {
+          "variantName": "TM 1220",
+          "variantNameBn": "টিএম ১২২০",
+          "brand": "A.R. Malik Seeds",
+          "brandBn": "এ.আর. মালিক সিডস",
+          "weightOrUnit": "5g packet",
+          "weightOrUnitBn": "৫ গ্রাম প্যাকেট",
+          "priceBdt": 900,
+          "originalPriceBdt": 1250
+        },
+        {
+          "variantName": "Bornali",
+          "variantNameBn": "বর্ণালী",
+          "brand": "Ispahani Agro",
+          "brandBn": "ইস্পাহানি এগ্রো",
+          "weightOrUnit": "5g packet",
+          "weightOrUnitBn": "৫ গ্রাম প্যাকেট",
+          "priceBdt": 85,
+          "originalPriceBdt": 100
+        },
+        {
+          "variantName": "BGL-757",
+          "variantNameBn": "বিজিএল-৭৫৭",
+          "brand": "Bondhon Seeds",
+          "brandBn": "বন্ধন সিডস",
+          "weightOrUnit": "5g packet",
+          "weightOrUnitBn": "৫ গ্রাম প্যাকেট",
+          "priceBdt": 965,
+          "originalPriceBdt": 1000
+        },
+        {
+          "variantName": "Wonderful-2",
+          "variantNameBn": "ওয়ান্ডারফুল-২",
+          "brand": "Agricola Ltd",
+          "brandBn": "এগ্রিকোলা লিমিটেড",
+          "weightOrUnit": "5g packet",
+          "weightOrUnitBn": "৫ গ্রাম প্যাকেট",
+          "priceBdt": 950,
+          "originalPriceBdt": 1550
+        },
+        {
+          "variantName": "Uhud F1-Hybrid",
+          "variantNameBn": "উহুদ এফ১-হাইব্রিড",
+          "brand": "Bizpata",
+          "brandBn": "বিজপাটা",
+          "weightOrUnit": "5g packet",
+          "weightOrUnitBn": "৫ গ্রাম প্যাকেট",
+          "priceBdt": 960,
+          "originalPriceBdt": 1450
+        },
+        {
+          "variantName": "Sultan Sulaiman",
+          "variantNameBn": "সুলতান সুলাইমান",
+          "brand": "Lal Teer",
+          "brandBn": "লাল তীর",
+          "weightOrUnit": "5g packet",
+          "weightOrUnitBn": "৫ গ্রাম প্যাকেট",
+          "priceBdt": 720,
+          "originalPriceBdt": 3600
+        },
+        {
+          "variantName": "Jhalok-15",
+          "variantNameBn": "ঝলক-১৫",
+          "brand": "Agricola Ltd",
+          "brandBn": "এগ্রিকোলা লিমিটেড",
+          "weightOrUnit": "5g packet",
+          "weightOrUnitBn": "৫ গ্রাম প্যাকেট",
+          "priceBdt": 230,
+          "originalPriceBdt": 340
+        },
+        {
+          "variantName": "Udoy",
+          "variantNameBn": "উদয়",
+          "brand": "ACI Seed",
+          "brandBn": "এসিআই সিড",
+          "weightOrUnit": "5g packet",
+          "weightOrUnitBn": "৫ গ্রাম প্যাকেট",
+          "priceBdt": 715,
+          "originalPriceBdt": 1125
+        },
+        {
+          "variantName": "Mitali",
+          "variantNameBn": "মিতালি",
+          "brand": "Ispahani Agro",
+          "brandBn": "ইস্পাহানি এগ্রো",
+          "weightOrUnit": "5g packet",
+          "weightOrUnitBn": "৫ গ্রাম প্যাকেট",
+          "priceBdt": 345,
+          "originalPriceBdt": 5680
+        },
+        {
+          "variantName": "Dipali",
+          "variantNameBn": "দিপালি",
+          "brand": "Manik Seed",
+          "brandBn": "মণিক সিড",
+          "weightOrUnit": "5g packet",
+          "weightOrUnitBn": "৫ গ্রাম প্যাকেট",
+          "priceBdt": 155,
+          "originalPriceBdt": 160
+        },
+        {
+          "variantName": "Cherry Tomato Dazzling F1",
+          "variantNameBn": "চেরি টমেটো ড্যাজলিং এফ১",
+          "brand": "MGS1378",
+          "brandBn": "এমজিএস১৩৭৮",
+          "weightOrUnit": "20 seeds",
+          "weightOrUnitBn": "২০টি বীজ",
+          "priceBdt": 85
+        },
+        {
+          "variantName": "Cherry Tomato Sweet Girl F1",
+          "variantNameBn": "চেরি টমেটো সুইট গার্ল এফ১",
+          "brand": "ChiaTai",
+          "brandBn": "চিয়াটাই",
+          "weightOrUnit": "50 seeds",
+          "weightOrUnitBn": "৫০টি বীজ",
+          "priceBdt": 260
+        },
+        {
+          "variantName": "Cherry Tomato Yellow F1",
+          "variantNameBn": "চেরি টমেটো ইয়েলো এফ১",
+          "brand": "AAA Thai",
+          "brandBn": "এএএ থাই",
+          "weightOrUnit": "20 seeds",
+          "weightOrUnitBn": "২০টি বীজ",
+          "priceBdt": 160,
+          "originalPriceBdt": 260
+        },
+        {
+          "variantName": "Cherry Tomato Red F1",
+          "variantNameBn": "চেরি টমেটো রেড এফ১",
+          "brand": "AAA Thai",
+          "brandBn": "এএএ থাই",
+          "weightOrUnit": "0.5g packet",
+          "weightOrUnitBn": "০.৫ গ্রাম প্যাকেট",
+          "priceBdt": 180,
+          "originalPriceBdt": 260
+        }
+      ]
+    }
+  ]
+}

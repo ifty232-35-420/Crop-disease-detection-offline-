@@ -1,0 +1,3 @@
+chili_cercospora_leaf_spot
+chili_healthy
+chili_powdery_mildew

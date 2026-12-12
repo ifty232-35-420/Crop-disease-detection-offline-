@@ -1,0 +1,4 @@
+rice_bacterial_leaf_blight
+rice_blast
+rice_brown_spot
+rice_healthy

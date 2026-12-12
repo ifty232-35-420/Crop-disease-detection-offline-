@@ -1,0 +1,7 @@
+banana
+chili
+jute
+mango
+potato
+rice
+tomato
